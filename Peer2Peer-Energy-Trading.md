@@ -1,0 +1,1 @@
+GrünStromJetons sind Tokens der Cryptowährung Ethereum, welche dem EIP-20 Standard folgen. Dadurch kann jeder Anwender frei mit jeder Client-Anwendung diese Tokens tauschen, handeln oder umwandeln.  
