@@ -1,5 +1,0 @@
-
-GrünStromJetons
-======================
-
-Quick Start
